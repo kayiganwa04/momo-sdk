@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">TcnDriveSdkDemo</string>
+
+
+    <string name="background_CCH_cx_param_1">1~第1层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_2">2~第2层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_3">3~第3层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_4">4~第4层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_5">5~第5层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_6">6~第6层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_7">7~第7层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_8">8~第8层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_9">9~第9层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_10">10~倾倒高度上限 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_11">11~倾倒高度下限 5~20000(300,R/W)</string>
+    <string name="background_CCH_cx_param_12">12~最底层高度 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_13">13~上下可移动距离 5~20000(12000,R/W)</string>
+    <string name="background_CCH_cx_param_14">14~左右可移动距离 5~20000(10,R/W)</string>
+    <string name="background_CCH_cx_param_15">15~倾倒左右步数 5~20000(4000,R/W)</string>
+    <string name="background_CCH_cx_param_16">16~基准列左右步数  5-20000(4000,R/W)</string>
+    <string name="background_CCH_cx_param_17">17~层数 1-9(1,R/W)</string>
+    <string name="background_CCH_cx_param_18">18~默认霍尔值(2100,R/W) 0~20000</string>
+    <string name="background_CCH_cx_param_19">19~等待取货时间s 5~3600(60,R/W)</string>
+    <string name="background_CCH_cx_param_20">20~取货时X轴偏移量 500-30000(2000,R/W)</string>
+    <string name="background_CCH_cx_param_21">21~取货时Y轴偏移量 0~100(60,R/W)</string>
+    <string name="background_CCH_cx_param_22">22~除雾控制  0关 1开  0~1(1,R/W)</string>
+    <string name="background_CCH_cx_param_23">23~灯控制 0关  1开  0~8(1,R/W)</string>
+    <string name="background_CCH_cx_param_24">24~温控模式  0~2(0,R/W)</string>
+    <string name="background_CCH_cx_param_25">25~目标温度  0~99(0,R/W)</string>
+    <string name="background_CCH_cx_param_26">26~温差控制  0~4(1,R/W)</string>
+    <string name="background_CCH_cx_param_27">27~化霜时间S  0~3000(1200,R/W)</string>
+    <string name="background_CCH_cx_param_28">28~化霜间隔 S  0~7200(7200,R/W)</string>
+    <string name="background_CCH_cx_param_29">29~压缩机保护间隔S  0~12000(240,R/W)</string>
+    <string name="background_CCH_cx_param_30">30~左右电机最大电流S  100~7000(5000,R/W)</string>
+    <string name="background_CCH_cx_param_31">31~左右电机最小电流   5~200(50,R/W)</string>
+    <string name="background_CCH_cx_param_32">32~左右电机最大驱动力  10~100(100,R/W)</string>
+    <string name="background_CCH_cx_param_33">33~取货转筒电机最大电流  100~3000(2300,R/W)</string>
+    <string name="background_CCH_cx_param_34">34~取货转筒电机最小电流  10~200(50,R/W)</string>
+    <string name="background_CCH_cx_param_35">35~取货转筒电机最大驱动力  10~100(50,R/W)</string>
+    <string name="background_CCH_cx_param_36">36~上下电机最大电流 0-32767(5000,R/W)</string>
+    <string name="background_CCH_cx_param_37">37~上下电机最小电流 0-32767(50,R/W)</string>
+    <string name="background_CCH_cx_param_38">38~上下电机最大驱动力 0-32767(100,R/W)</string>
+    <string name="background_CCH_cx_param_39">39~卷货电机最大电流 0~32767(0,R/W)</string>
+    <string name="background_CCH_cx_param_40">40~卷货电机最小电流 0~32767(0,R/W)</string>
+    <string name="background_CCH_cx_param_41">41~卷货电机最大驱动力 0~32767(0,R/W)</string>
+    <string name="background_CCH_cx_param_42">42~卷货电机收回最驱动力 0-32767(0,R/W)</string>
+    <string name="background_CCH_cx_param_43">43~左右电机加速度因子 10ms加速度*100 0~1000(120,R/W)</string>
+    <string name="background_CCH_cx_param_44">44~上下电机加速度因子10ms加速度*100 0~1000(20,R/W)</string>
+    <string name="background_CCH_cx_param_45">45~装到货后延时Nms再移动 10-5000(10,R/W)</string>
+    <string name="background_CCH_cx_param_46">46~货物离开底部光电后多长时间关门(若货没落底,则此时间要加长)S 1-255(5,R/W)</string>
+    <string name="background_CCH_cx_param_47">47~上下电机保持力 0~100(5,R/W)</string>
+    <string name="background_CCH_cx_param_48">48~取货转筒夹手电流 0-30000(0,R/W)</string>
+    <string name="background_CCH_cx_param_49">49~保留 10~32000(20000,R/W)</string>
+    <string name="background_CCH_cx_param_50">50~保留 1~1000(10,R/W)</string>
+    <string name="background_CCH_cx_param_51">51~保留 1~10000(1000,R/W)</string>
+    <string name="background_CCH_cx_param_52">128~当前温度(,R)</string>
+    <string name="background_CCH_cx_param_53">129~查询各种状态(,R)</string>
+    <string name="background_CCH_cx_param_54">130~温控模式</string>
+    <string name="background_CCH_cx_param_55">131~当前X位置(,R)</string>
+    <string name="background_CCH_cx_param_56">132~当前Y位置(,R)</string>
+    <string name="background_CCH_cx_param_57">133~ADC值</string>
+
+    <string name="background_CCH_zx_param_1">1~{#}左右电机移动,输入格式十六进制(d1d2d3d4)</string>
+    <string name="background_CCH_zx_param_2">2~{#}上下电机移动,输入格式十六进制(d1d2d3d4) D1:模式 D2,D3目标步数/货道数 D4,超时时间。向D2,D3位置快速移动，最多D4秒</string>
+    <string name="background_CCH_zx_param_3">3~{#}上下左右移动,输入格式十进制 D1=0原点,D1:1-254:移动到 XX货道,D1:255移动到取货口位置</string>
+    <string name="background_CCH_zx_param_4">4~{#}常规电机操作,输入格式十六进制(d1d2d3d4) D1:1防盗锁电机 D2=0/1 锁住/解锁</string>
+    <string name="background_CCH_zx_param_5">5~{#}电机移动步数,输入格式十六进制(d1d2d3d4) D1=0：右移 1：左移 2：下移 3：上移, D3,D4距离*10，例：2.0mm  D3=0,D4=14</string>
+    <string name="background_CCH_zx_param_6">6~{1}特殊过程 D1: 模式, 1：转筒转到取货状态</string>
+    <string name="background_CCH_zx_param_7">6~{2}特殊过程 D1: 模式, 2：转筒转到进货状态</string>
+    <string name="background_CCH_zx_param_8">6~{3}特殊过程 D1: 模式, 3：卷货电机卷货N秒</string>
+    <string name="background_CCH_zx_param_9">6~{4}特殊过程 D1: 模式, 4：卷货电机收回</string>
+    <string name="background_CCH_zx_param_10">6~{5}特殊过程 D1: 模式, 5：整机学习</string>
+    <string name="background_CCH_zx_param_11">6~{6}特殊过程 D1: 模式, 6：层高学习</string>
+    <string name="background_CCH_zx_param_12">7~{1}层货道左右学习, 1d2d3d4 第1层货道左右学习</string>
+    <string name="background_CCH_zx_param_13">7~{2}2d2d3d4 第2层货道左右学习</string>
+    <string name="background_CCH_zx_param_14">7~{3}3d2d3d4 第3层货道左右学习</string>
+    <string name="background_CCH_zx_param_15">7~{4}4d2d3d4 第4层货道左右学习</string>
+    <string name="background_CCH_zx_param_16">7~{5}5d2d3d4 第5层货道左右学习</string>
+    <string name="background_CCH_zx_param_17">7~{6}6d2d3d4 第6层货道左右学习</string>
+    <string name="background_CCH_zx_param_18">10~恢复默认参数","11~{#}2d2d3d4 复位</string>
+    <string name="background_CCH_zx_param_19">2~{05000000}示例 Y放空</string>
+    <string name="background_CCH_zx_param_20">2~{0a000020}示例 Y倾筒高限值</string>
+    <string name="background_CCH_zx_param_21">2~{0b000020}示例 Y倾筒低限值</string>
+    <string name="background_CCH_zx_param_22">2~{08010020}示例 第1层</string>
+    <string name="background_CCH_zx_param_23">2~{08020020}示例 第2层</string>
+    <string name="background_CCH_zx_param_24">2~{08030020}示例 第3层</string>
+    <string name="background_CCH_zx_param_25">2~{08040020}示例 第4层</string>
+    <string name="background_CCH_zx_param_26">2~{08050020}示例 第5层</string>
+    <string name="background_CCH_zx_param_27">3~{00000020}示例 原点</string>
+    <string name="background_CCH_zx_param_28">3~{ff000020}示例 倾筒口</string>
+    <string name="background_CCH_zx_param_29">6~{01000000}示例 转筒可取货状态</string>
+    <string name="background_CCH_zx_param_30">6~{02000000}示例 转筒可进货状态</string>
+    <string name="background_CCH_zx_param_31">6~{03010000}示例 卷货电机齿轮外摆5S</string>
+    <string name="background_CCH_zx_param_32">6~{04000000}示例 卷货电机齿轮收回</string>
+    <string name="background_CCH_zx_param_33">6~{05000000}示例 整机学习</string>
+    <string name="background_CCH_zx_param_34">6~{06000000}示例 层高学习</string>
+    <string name="background_CCH_zx_param_35">7~{01000000}示例 第1层学习</string>
+    <string name="background_CCH_zx_param_36">7~{02000000}示例 第2层学习</string>
+    <string name="background_CCH_zx_param_37">7~{03000000}示例 第3层学习</string>
+    <string name="background_CCH_zx_param_38">7~{04000000}示例 第4层学习</string>
+    <string name="background_CCH_zx_param_39">7~{05000000}示例 第5层学习</string>
+    <string name="background_CCH_zx_param_40">a~{00534845}示例 恢复默认参数</string>
+
+    <string name="background_CCH_bb_param_1">4~电机板版本(R)</string>
+    <string name="background_CCH_bb_param_2">30~主板ID</string>
+    <string name="background_CCH_bb_param_3">31~第1块从板(电机)ID</string>
+</resources>

@@ -1,0 +1,24 @@
+# Build outputs
+*.apk
+*.aab
+*.dex
+build/
+TcnDriveSdkDemo/build/
+TcnDriveSdkDemo/app/build/
+
+# Gradle
+.gradle/
+TcnDriveSdkDemo/.gradle/
+
+# Local config (machine-specific; do not commit secrets)
+local.properties
+TcnDriveSdkDemo/local.properties
+
+# Android Studio / IDE
+.idea/
+*.iml
+.DS_Store
+
+# Keystore (never commit)
+*.jks
+*.keystore
